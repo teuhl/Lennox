@@ -1,0 +1,46 @@
+<nodeDefs>
+  <nodeDef id="lennox_ctrl" nls="lctrl">
+    <editors />
+    <sts>
+      <st id="ST" editor="bool" />
+      <st id="GV0" editor="temp_f" />
+    </sts>
+    <cmds>
+      <sends />
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+
+  <nodeDef id="lennox_zone" nls="lzone">
+    <editors />
+    <sts>
+      <st id="ST" editor="temp_f" />
+      <st id="CLIHUM" editor="hum_pct" />
+      <st id="CLISPH" editor="sp_f" />
+      <st id="CLISPC" editor="sp_f" />
+      <st id="CLIMD" editor="hvac_mode" />
+      <st id="CLIFS" editor="fan_mode" />
+      <st id="CLIHCS" editor="hvac_state" />
+    </sts>
+    <cmds>
+      <sends />
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="SET_HSP">
+          <p id="" editor="sp_f" init="CLISPH" />
+        </cmd>
+        <cmd id="SET_CSP">
+          <p id="" editor="sp_f" init="CLISPC" />
+        </cmd>
+        <cmd id="SET_MODE">
+          <p id="" editor="hvac_mode" init="CLIMD" />
+        </cmd>
+        <cmd id="SET_FAN">
+          <p id="" editor="fan_mode" init="CLIFS" />
+        </cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+</nodeDefs>

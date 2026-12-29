@@ -1,0 +1,24 @@
+{
+  "name": "Lennox S30/E30",
+  "docs": "https://github.com/teuhl/Lennox",
+  "type": "python3",
+  "executable": "lennox.py",
+  "install": "install.sh",
+  "description": "Local LAN plugin for Lennox iComfort S30/E30/M30/S40 smart thermostats.",
+  "notice": "Uses local HTTPS connection via lennoxs30api.",
+  "shortPoll": "30",
+  "longPoll": "120",
+  "credits": [
+    {
+      "title": "udi-lennox-s30",
+      "author": "Tom Uhl",
+      "version": "1.0.0",
+      "date": "December 2026",
+      "source": "https://github.com/teuhl/Lennox",
+      "license": "https://raw.githubusercontent.com/yourusername/udi-lennox-s30/main/LICENSE"
+    }
+  ],
+  "customParams": {
+    "thermostat_ip": ""
+  }
+}

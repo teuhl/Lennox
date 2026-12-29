@@ -1,0 +1,23 @@
+<editors>
+  <editor id="bool">
+    <range uom="2" subset="0,1" />
+  </editor>
+  <editor id="temp_f">
+    <range uom="17" min="-40" max="140" prec="0" />
+  </editor>
+  <editor id="sp_f">
+    <range uom="17" min="45" max="95" prec="0" />
+  </editor>
+  <editor id="hum_pct">
+    <range uom="22" min="0" max="100" prec="0" />
+  </editor>
+  <editor id="hvac_mode">
+    <range uom="25" subset="0-4" nls="HMODE" />
+  </editor>
+  <editor id="fan_mode">
+    <range uom="25" subset="0-2" nls="FMODE" />
+  </editor>
+  <editor id="hvac_state">
+    <range uom="25" subset="0-2" nls="HSTATE" />
+  </editor>
+</editors>

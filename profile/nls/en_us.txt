@@ -1,0 +1,37 @@
+# Controller
+ND-lennox_ctrl-NAME = Lennox Controller
+ND-lennox_ctrl-ICON = Thermostat
+ST-lctrl-ST-NAME = Connected
+ST-lctrl-GV0-NAME = Outdoor Temp
+CMD-lctrl-QUERY-NAME = Query
+
+# Zone
+ND-lennox_zone-NAME = Lennox Thermostat Zone
+ND-lennox_zone-ICON = Thermostat
+ST-lzone-ST-NAME = Indoor Temp
+ST-lzone-CLIHUM-NAME = Humidity
+ST-lzone-CLISPH-NAME = Heat Setpoint
+ST-lzone-CLISPC-NAME = Cool Setpoint
+ST-lzone-CLIMD-NAME = HVAC Mode
+ST-lzone-CLIFS-NAME = Fan Mode
+ST-lzone-CLIHCS-NAME = Operating State
+CMD-lzone-QUERY-NAME = Query
+CMD-lzone-SET_HSP-NAME = Set Heat Setpoint
+CMD-lzone-SET_CSP-NAME = Set Cool Setpoint
+CMD-lzone-SET_MODE-NAME = Set HVAC Mode
+CMD-lzone-SET_FAN-NAME = Set Fan Mode
+
+# Modes
+HMODE-0 = Off
+HMODE-1 = Heat
+HMODE-2 = Cool
+HMODE-3 = Heat & Cool
+HMODE-4 = Emergency Heat
+
+FMODE-0 = Auto
+FMODE-1 = On
+FMODE-2 = Circulate
+
+HSTATE-0 = Idle
+HSTATE-1 = Heating
+HSTATE-2 = Cooling

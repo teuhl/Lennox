@@ -1,0 +1,3 @@
+udi_interface
+lennoxs30api
+aiohttp==3.9.5
