@@ -69,7 +69,17 @@ class LennoxController(udi_interface.Node):
         self.poly.addNode(self)
 
     def parameter_handler(self, params):
-        self.ip = params.get('thermostat_ip', '').strip() or None
+        params = params or {}
+        defaults = {
+            'thermostat_ip': '',
+        }
+        missing = {k: v for k, v in defaults.items() if k not in params}
+        if missing:
+            custom_params = udi_interface.Custom(self.poly, 'customparams')
+            custom_params.load(params)
+            for k, v in missing.items():
+                custom_params[k] = v
+        self.ip = (params.get('thermostat_ip') or '').strip() or None
         LOGGER.info(f"Configured Lennox thermostat IP: {self.ip}")
 
     def start(self):
