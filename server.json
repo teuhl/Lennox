@@ -1,5 +1,5 @@
 {
-  "name": "Lennox S30/E30",
+  "name": "Lennox",
   "docs": "https://github.com/teuhl/Lennox",
   "type": "python3",
   "executable": "lennox.py",
